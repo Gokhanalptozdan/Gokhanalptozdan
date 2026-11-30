@@ -1,6 +1,5 @@
-1.1.48
-Bağlanınca durum çubuğunda "Bağlandı (… sn)" yazar; ayarlar aynıysa yeniden bağlanmaz
-Wolvox kullanıcı adı ve şifresiyle giriş; bilgisayarda bir kez giriş yeterli
-Hız: açılış, barkod arama, stok listesi, kayıt ve bakiyeler hızlandı
-Ayar dosyaları program klasöründeki Settings klasöründe
-Eski şube transferlerini merkeze gönderme düzeltmesi onarıldı
+1.1.49
+Güvenlik: güncellemeler artık dijital imzayla doğrulanır; imzası tutmayan dosya kurulmaz
+Güvenlik: hatırlanan giriş bilgisi korumalı; ayar dosyası elle değiştirilirse giriş yeniden istenir (bu sürüme geçişte bir kez giriş yapılır)
+Güvenlik: SIRKET.FDB okunamazsa giriş yapılamaz (veritabanı ayarlarından SIRKET.FDB yolunu kontrol edin)
+Sunucu Ayarı: Firebird portu yalnızca yerel ağa açılır

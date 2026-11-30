@@ -1,6 +1,12 @@
 DELETE TRANSFER YÖNETİM SİSTEMİ - SÜRÜM NOTLARI
 Delete Yazılım ve İnovasyon
 
+1.1.49
+  • Güvenlik: güncellemeler artık dijital imzayla doğrulanır; imzası tutmayan dosya kurulmaz
+  • Güvenlik: hatırlanan giriş bilgisi korumalı; ayar dosyası elle değiştirilirse giriş yeniden istenir (bu sürüme geçişte bir kez giriş yapılır)
+  • Güvenlik: SIRKET.FDB okunamazsa giriş yapılamaz (veritabanı ayarlarından SIRKET.FDB yolunu kontrol edin)
+  • Sunucu Ayarı: Firebird portu yalnızca yerel ağa açılır
+
 1.1.48
   • Bağlantı bitince durum çubuğunda her zaman "Bağlandı (… sn)" yazar (giriş hatırlandığında "Bağlanıyor: Kullanıcı girişi…" yazısında kalıyordu)
   • Veritabanı… > Bağlan: ayarlar değişmediyse ve bağlıysa bağlantı koparılmaz, "Zaten bağlı" denir
