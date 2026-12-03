@@ -1,3 +1,3 @@
-1.2.6
-sha256=4a3768d8ca770eca0588101ba540e0134e2c9369e0e9321eae3b922f4a764f25
+1.2.7
+sha256=68b19427e03282a16111737a2e2722d12c91ed090dc23857b2fa51e300c27ba9
 Kurulum sihirbazi (KarZararRaporu_Kurulum_vX.exe) ve lisans eklendi; lisans Delete Transfer ile ortak. Wolvox 9 alanlariyla duzeltildi.
