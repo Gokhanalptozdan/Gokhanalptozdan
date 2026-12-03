@@ -1,0 +1,4 @@
+- 1.2.1: Veritabani dosyasi ilk acilista (ve "Veritabani sec" dugmesiyle) sectirilir.
+- 1.2.0: fbclient.dll otomatik bulunur; 32 bit exe; GitHub uzerinden otomatik guncelleme.
+- 1.1.0: Arka planda hizli okuma, ozet kartlar, arama, siralama, xlsx, guvenli guncelleme.
+- 1.0.0: Tarih araligi, grup / ara grup, 4 maliyet yontemi, Excel'e aktarma.
