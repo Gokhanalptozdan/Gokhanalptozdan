@@ -1,3 +1,3 @@
-1.2.9
-sha256=b1fd71c6cd871e806edf24c732edb13f897ea930a964778dab510c30b0f4d338
-Maliyet yontemi eklendi: Alis fiyati-1 (stok kartindaki 1. alis fiyati).
+1.2.10
+sha256=8a7d8e7edd2abd6d52c045b091f588e9873b589e5105e181a81fa253aee0dd2b
+Alis fiyati eksik olan urunler: ozet kart, turuncu satirlar ve "Yalnizca alis fiyati eksik olanlar" filtresi.
