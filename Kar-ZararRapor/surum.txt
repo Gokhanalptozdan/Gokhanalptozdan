@@ -1,3 +1,3 @@
-1.2.4
-sha256=f825894ca75c55f2211f35b0c1009230006a06e331779ea623931c8cdbaaf414
+1.2.5
+sha256=4a3768d8ca770eca0588101ba540e0134e2c9369e0e9321eae3b922f4a764f25
 Wolvox 9 alanlariyla duzeltildi (FATURA_DURUMU, iadeler dusulur, iptal/silinmis alinmaz); fbclient.dll otomatik bulunur.
