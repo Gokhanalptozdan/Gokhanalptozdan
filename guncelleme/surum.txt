@@ -1,2 +1,2 @@
-1.1.53
-Transfer irsaliyesinde Kaynak/Hedef "Personel" artık programa giriş yapan kullanıcı (şablondaki kişi yazılmıyor)
+1.1.54
+Ana ekrandaki "Şablon: ..." yazısı gizlendi

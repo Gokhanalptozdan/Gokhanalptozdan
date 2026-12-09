@@ -1,6 +1,9 @@
 DELETE TRANSFER YÖNETİM SİSTEMİ - SÜRÜM NOTLARI
 Delete Yazılım ve İnovasyon
 
+1.1.54
+  • Ana ekrandaki "Şablon: ..." yazısı gizlendi
+
 1.1.53
   • Transfer irsaliyesinde Kaynak/Hedef "Personel" artık programa giriş yapan kullanıcı (şablondaki kişi yazılmıyor)
 
