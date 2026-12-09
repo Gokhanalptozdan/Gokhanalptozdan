@@ -1,6 +1,9 @@
 DELETE TRANSFER YÖNETİM SİSTEMİ - SÜRÜM NOTLARI
 Delete Yazılım ve İnovasyon
 
+1.1.55
+  • Ana ekrandaki "Şablon: ..." yazısı gizlendi (1.1.54 ile aynı, yeniden derleme)
+
 1.1.54
   • Ana ekrandaki "Şablon: ..." yazısı gizlendi
 
