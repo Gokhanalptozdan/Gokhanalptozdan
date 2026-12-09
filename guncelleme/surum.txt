@@ -1,2 +1,2 @@
-1.1.52
-Hata düzeltmeleri ve iyileştirmeler
+1.1.53
+Transfer irsaliyesinde Kaynak/Hedef "Personel" artık programa giriş yapan kullanıcı (şablondaki kişi yazılmıyor)
