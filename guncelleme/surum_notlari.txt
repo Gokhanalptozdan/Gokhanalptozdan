@@ -1,6 +1,9 @@
 DELETE TRANSFER YÖNETİM SİSTEMİ - SÜRÜM NOTLARI
 Delete Yazılım ve İnovasyon
 
+1.1.52
+  • Hata düzeltmeleri ve iyileştirmeler
+
 1.1.49
   • Güvenlik: güncellemeler artık dijital imzayla doğrulanır; imzası tutmayan dosya kurulmaz
   • Güvenlik: hatırlanan giriş bilgisi korumalı; ayar dosyası elle değiştirilirse giriş yeniden istenir (bu sürüme geçişte bir kez giriş yapılır)

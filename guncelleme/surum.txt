@@ -1,5 +1,2 @@
-1.1.49
-Güvenlik: güncellemeler artık dijital imzayla doğrulanır; imzası tutmayan dosya kurulmaz
-Güvenlik: hatırlanan giriş bilgisi korumalı; ayar dosyası elle değiştirilirse giriş yeniden istenir (bu sürüme geçişte bir kez giriş yapılır)
-Güvenlik: SIRKET.FDB okunamazsa giriş yapılamaz (veritabanı ayarlarından SIRKET.FDB yolunu kontrol edin)
-Sunucu Ayarı: Firebird portu yalnızca yerel ağa açılır
+1.1.52
+Hata düzeltmeleri ve iyileştirmeler
