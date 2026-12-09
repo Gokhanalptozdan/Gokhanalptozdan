@@ -4,11 +4,11 @@ Delete Yazılım ve İnovasyon
 1.1.53
   • Transfer irsaliyesinde Kaynak/Hedef "Personel" artık programa giriş yapan kullanıcı (şablondaki kişi yazılmıyor)
 
-1.1.51
-  • Transfer irsaliyesinin carisi: adı hedef depo adıyla aynı olan cari otomatik seçilir
-
 1.1.52
   • Hata düzeltmeleri ve iyileştirmeler
+
+1.1.51
+  • Transfer irsaliyesinin carisi: adı hedef depo adıyla aynı olan cari otomatik seçilir
 
 1.1.49
   • Güvenlik: güncellemeler artık dijital imzayla doğrulanır; imzası tutmayan dosya kurulmaz
