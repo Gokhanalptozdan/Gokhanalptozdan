@@ -1,2 +1,2 @@
-1.1.55
-Ana ekrandaki "Şablon: ..." yazısı gizlendi
+1.1.56
+Hedef depo listesinde sadece bu şirketin depoları/şubeleri; transfer carisi hedef şube adındaki cari, yoksa kayıtta cari seçim ekranı (şube için hatırlanır)

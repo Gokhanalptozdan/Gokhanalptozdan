@@ -1,6 +1,11 @@
 DELETE TRANSFER YÖNETİM SİSTEMİ - SÜRÜM NOTLARI
 Delete Yazılım ve İnovasyon
 
+1.1.56
+  • Hedef depo listesinde sadece bağlanılan şirketin depoları ve şubeleri görünür (SIRKET.FDB'deki diğer şirketlerin şubeleri ve kurulumla gelen başka müşterinin depo listesi artık çıkmaz)
+  • Transfer carisi: ünvanı ya da kodu hedef şube adıyla birebir aynı olan cari seçilir ("ünvanında geçen" eşleşmesi kaldırıldı: MERKEZ için "...ARAŞTIRMA MERKEZİ" carisi seçiliyordu)
+  • Hedef şube adında cari yoksa kaydederken cari seçim ekranı açılır; seçilen cari o şube için hatırlanır. Cari seçilmezse transfer kaydedilmez
+
 1.1.55
   • Ana ekrandaki "Şablon: ..." yazısı gizlendi (1.1.54 ile aynı, yeniden derleme)
 
