@@ -1,6 +1,10 @@
 DELETE TRANSFER YÖNETİM SİSTEMİ - SÜRÜM NOTLARI
 Delete Yazılım ve İnovasyon
 
+1.1.57
+  • Transfer carisi artık KAYNAK depo adındaki cari (ünvanı ya da kodu birebir aynı). Yoksa kaydederken cari seçim ekranı açılır; seçim o depo için hatırlanır
+  • Yeni "Üretimsiz Zayiat" düğmesi (Shift+F7): Zayiat ile aynı çalışır ama reçeteli ürünler üretilmez, ürün mevcut stoktan olduğu gibi düşülür
+
 1.1.56
   • Hedef depo listesinde sadece bağlanılan şirketin depoları ve şubeleri görünür (SIRKET.FDB'deki diğer şirketlerin şubeleri ve kurulumla gelen başka müşterinin depo listesi artık çıkmaz)
   • Transfer carisi: ünvanı ya da kodu hedef şube adıyla birebir aynı olan cari seçilir ("ünvanında geçen" eşleşmesi kaldırıldı: MERKEZ için "...ARAŞTIRMA MERKEZİ" carisi seçiliyordu)

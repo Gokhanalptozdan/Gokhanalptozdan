@@ -1,2 +1,2 @@
-1.1.56
-Hedef depo listesinde sadece bu şirketin depoları/şubeleri; transfer carisi hedef şube adındaki cari, yoksa kayıtta cari seçim ekranı (şube için hatırlanır)
+1.1.57
+Transfer carisi kaynak depo adındaki cari; yeni Üretimsiz Zayiat düğmesi (Shift+F7): reçeteli ürünler üretilmeden zayiat
